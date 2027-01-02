@@ -11,3 +11,16 @@ The photographs in "A night in pictures" and the services section directly below
 | Gallery: The room, ready for the night | `images/nursery-lamplight.webp` | Việt Anh Nguyễn | https://www.pexels.com/photo/cozy-nursery-setting-with-teddy-bears-and-lamp-31122087/ |
 | Services: main photograph | `images/quiet-rest.webp` | William Fortunato | https://www.pexels.com/photo/black-young-mom-with-newborn-sleeping-baby-in-arms-at-home-6393322/ |
 | Services: detail photograph | `images/nursery-mobile.webp` | Alexander Mass | https://www.pexels.com/photo/cozy-baby-nursery-with-gentle-teddy-bear-mobile-36276507/ |
+
+## Hero and "From arrival to morning"
+
+The following photographs are also from Pexels under the [Pexels License](https://www.pexels.com/license/). They were cropped, lightly colour-graded, and converted to WebP. The desktop hero was flipped horizontally to leave space for the headline. The mobile hero extends the photograph with a softened background below the subjects.
+
+| Use | Local file | Photographer | Source |
+| --- | --- | --- | --- |
+| Hero: desktop | `images/hero-resting.webp` | William Fortunato | https://www.pexels.com/photo/mother-looking-at-her-sleeping-baby-6392902/ |
+| Hero: mobile and tablet | `images/hero-cuddle-mobile.webp` | William Fortunato | https://www.pexels.com/photo/6393178/ |
+| From arrival to morning: We arrive and settle in | `images/night-arrival.webp` | William Fortunato | https://www.pexels.com/photo/6392907/ |
+| From arrival to morning: Feeding and the usual routine | `images/night-feeding.webp` | Anna Shvets | https://www.pexels.com/photo/11369238/ |
+| From arrival to morning: Quiet supervision | `images/night-supervision.webp` | William Fortunato | https://www.pexels.com/photo/black-mother-stroking-baby-lying-on-bed-6393247/ |
+| From arrival to morning: The visit comes to a close | `images/night-bedside.webp` | Mateusz Pielech | https://www.pexels.com/photo/29252558/ |
